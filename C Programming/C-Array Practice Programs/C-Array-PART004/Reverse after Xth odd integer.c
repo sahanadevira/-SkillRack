@@ -26,33 +26,40 @@ Example Output 1:
 54 85 20
 */
 Solution:
+
 #include <stdio.h>
 #include <stdlib.h>
 
-int main(){
+int main()
+{
     int n, x;
     scanf("%d%d", &n, &x);
     int arr[n];
     for(int i = 0; i < n; i++){
         scanf("%d", &arr[i]);
     }
-    for(int i = 0; i < n; i++){
-        for(int j = i + 1; j < n; j++){
-            if(arr[i] == x){
-                if(arr[i] > arr[j]){
-                    int temp = arr[i];
-                    arr[i] = arr[j];
-                    arr[j] = temp;
-                }
-                else if(arr[i + 1] == '\0'){
-                    printf("-1");
-                }
+    int count = 0;
+    int pos = -1;
+    for(int i = 0;i < n;i++){
+        if(arr[i] % 2 != 0){
+            count++;
+            if(count == x){
+                pos = i;
+                break;
             }
         }
     }
 
-    for(int i = 0; i < n; i++){
-        printf("%d ", arr[i]);
+    if(pos == n - 1){
+        printf("-1");
     }
-  return 0;
+    else{
+        for(int i = n - 1;i > pos;i--){
+            printf("%d ", arr[i]);
+        }
+    }
+return 0;
 }
+
+    
+                   
