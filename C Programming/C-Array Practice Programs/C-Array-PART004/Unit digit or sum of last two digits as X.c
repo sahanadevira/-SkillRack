@@ -52,7 +52,7 @@ int main(){
     }
     int count = 0;
     for(int i = n-1;i>=0;i--){
-        if(arr[i]%10 == x){
+        if(arr[i]%10 == x && arr[i]%2 != 0){
             printf("%d ",arr[i]);
             count++;
         }
