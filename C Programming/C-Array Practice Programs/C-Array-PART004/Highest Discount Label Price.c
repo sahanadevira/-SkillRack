@@ -57,7 +57,6 @@ int n;
 scanf("%d",&n);
 int arr1[n];
 int arr2[n];
-printf("S");
 for(int i = 0;i<n;i++){
     scanf("%d",&arr1[i]);
 }
