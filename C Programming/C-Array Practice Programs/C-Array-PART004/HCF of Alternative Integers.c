@@ -61,3 +61,4 @@ int main()
     }
 }
 //Euclidean Algorithm to find HCF 
+//Array traversal
